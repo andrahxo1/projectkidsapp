@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: #f0f9ff;
+    padding-block: 1rem;
+}
+.innerNav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navRight{
+    width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.genLayout{
+    margin: auto;
+    max-width: 1100px;
+}
+.navItems{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.navItems>a{
+    color:#536a79;
+text-decoration: none;
+text-transform: capitalize;
+font-size: 13px;
+font-weight: 700;
+opacity: .8;
+}
+
+.navItems>a:first-child{
+ color: #0a0650;
+}
+.navIcons{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.navIcons>button{
+    width: 130px;
+    background-color: #0a0650;
+    color: #fff;
+    padding: .4rem 0.5rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 10px;
+}
+.navIcons>button:last-child{
+    background-color: transparent;
+    color: #0a0650;
+    border: 1px solid #0a0650;
+}
